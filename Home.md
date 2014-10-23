@@ -29,6 +29,9 @@ ubuntu                         trusty              eca7633ed783        2 days ag
 
 Once you have the images, get ready to run them.  As documented in the launchcommands.txt, here are the steps and explanations:
 
+### Java and Tomcat
+Instead of using existing images for Java and Tomcat by other Docker community members, we have chosen to replicate these within our own Netflix trusted builds, so we have complete control over the versions of Java and Tomcat.  Also, by creating our own we are certain about their contents making the builds even more trustable.  You should not need to run these images by themselves as they are just base images for the following NetflixOSS images.
+
 ### Asgard
 ```
 docker run -d --name asgard -v `pwd`/asgard/Config.groovy.mine:/root/.asgard/Config.groovy netflixoss-asgard:1.5
