@@ -2,14 +2,14 @@ Base Images:
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
-| java   | ubuntu | Oracle Java X.X.X |
-| tomcat | java | Tomcat 7.X.X |
+| java   | ubuntu | Oracle Java 1.7.0_72-b14 |
+| tomcat | java | Tomcat 7.0.56 |
 
 Standalone Images:
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
-| exhibitor-zookeeper | java | Exhibitor 1.5.2 and Zookeeper X.X.X.X |
+| exhibitor-zookeeper | java | Exhibitor 1.5.2 and Zookeeper 3.4.6 |
 | asgard | tomcat | Asgard 1.5 |
 
 Runtime Platform Images:
