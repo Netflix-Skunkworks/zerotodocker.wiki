@@ -14,7 +14,7 @@ If you want to know how it works:
 
 Once you have the images, your docker images output should look something like this:
 
-``
+```
 root@ubuntu:~# docker images
 REPOSITORY                     TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
 netflixoss-hello-netflix-oss   1.0.27              9718ea216e09        About an hour ago   553.2 MB
@@ -25,7 +25,7 @@ netflixoss-asgard              1.5                 1edeb9cc7992        About an 
 netflixoss-tomcat              7                   ec887d6ad95b        About an hour ago   535.1 MB
 netflixoss-java                7                   6ba71d3e998f        About an hour ago   501 MB
 ubuntu                         trusty              eca7633ed783        2 days ago          192.7 MB
-``
+```
 
 Once you have the images, get ready to run them.  As documented in the launchcommands.txt, here are the steps and explanations:
 
