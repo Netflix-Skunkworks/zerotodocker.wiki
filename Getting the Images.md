@@ -12,13 +12,13 @@ Once you have the images, your docker images output should look something like t
 
 ```
 root@ubuntu:~# docker images
-REPOSITORY                     TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
-netflixoss-hello-netflix-oss   1.0.27              9718ea216e09        About an hour ago   553.2 MB
-netflixoss-zuul                1.0.28              25fb1807d471        About an hour ago   574.8 MB
-netflixoss-exhibitor           1.5.2               9035b8ddcc03        About an hour ago   700.1 MB
-netflixoss-eureka              1.1.142             119612ab4c49        About an hour ago   558.9 MB
-netflixoss-asgard              1.5                 1edeb9cc7992        About an hour ago   614.8 MB
-netflixoss-tomcat              7                   ec887d6ad95b        About an hour ago   535.1 MB
-netflixoss-java                7                   6ba71d3e998f        About an hour ago   501 MB
-ubuntu                         trusty              eca7633ed783        2 days ago          192.7 MB
+REPOSITORY                     TAG                 IMAGE ID            CREATED              VIRTUAL SIZE
+netflixoss/hello-netflix-oss   1.0.27              0920057caf68        About a minute ago   553.2 MB
+netflixoss/zuul                1.0.28              a9cf9953feaa        About a minute ago   574.8 MB
+netflixoss/exhibitor           1.5.2               70b257de21c3        2 minutes ago        700.1 MB
+netflixoss/eureka              1.1.142             1d44a52d6815        3 minutes ago        558.9 MB
+netflixoss/asgard              1.5                 9852150552e7        3 minutes ago        614.8 MB
+netflixoss/tomcat              7                   02680e4694ef        3 minutes ago        535.1 MB
+netflixoss/java                7                   39d72e08cac7        4 minutes ago        501 MB
+ubuntu                         trusty              eca7633ed783        3 days ago           192.7 MB
 ```
