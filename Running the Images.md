@@ -5,7 +5,7 @@ Instead of using existing images for Java and Tomcat by other Docker community m
 
 ### Asgard
 ```
-docker run -d --name asgard -v `pwd`/asgard/Config.groovy.mine:/root/.asgard/Config.groovy netflixoss-asgard:1.5
+docker run -d --name asgard -v `pwd`/asgard/Config.groovy.mine:/root/.asgard/Config.groovy netflixoss/asgard:1.5
 ```
 Before running this command, you must create a Config.groovy.mine by customizing the provided Config.groovy.  You will see that you need to provide your Amazon EC2 AccountIDNumber, AccountAccessKeyId, AccountAccessKeySecretKey updating four fields.  By running this command you will be adding your Config.groovy into where Asgard looks for configuration.
 
@@ -17,7 +17,7 @@ http://ASGARDIPADDRESS:8080/
 
 ### Exhibitor and Zookeeper
 ``
-docker run -d --name exhibitor netflixoss-exhibitor:1.5.2
+docker run -d --name exhibitor netflixoss/exhibitor:1.5.2
 ``
 
 Once started, obtain the IP address using dinspect.sh and then load the following url:
@@ -28,7 +28,7 @@ http://EXHIBITORIPADDRESS:8080/exhibitor/v1/ui/index.html
 
 ### Eureka
 ```
-docker run -d --name eureka -d netflixoss-eureka:1.1.142
+docker run -d --name eureka -d netflixoss/eureka:1.1.142
 ```
 
 This will start the Eureka server with a name of "eureka", which means anyone who links to the container will be able to address the server via the hostname **eureka**.
@@ -41,7 +41,7 @@ http://EUREKAIPADDRESS:8080/eureka/
 
 ### Hello Netflix OSS Sample application
 ```
-docker run -d --name hello-netflix-oss --link eureka:eureka netflixoss-hello-netflix-oss:1.0.27
+docker run -d --name hello-netflix-oss --link eureka:eureka netflixoss/hello-netflix-oss:1.0.27
 ```
 
 This will start a sample Karyon server.  The container will be linked to the Eureka container instance, so a minute or so after startup, you should see it show up in the Eureka console.
@@ -55,7 +55,7 @@ http://HELLONETFLIXOSSIPADDRESS:8077/
 
 ### Zuul
 ```
-docker run -e "origin.zuul.client.DeploymentContextBasedVipAddresses=HELLO-NETFLIX-OSS" -d --name zuul --link eureka:eureka netflixoss-zuul:1.0.28
+docker run -e "origin.zuul.client.DeploymentContextBasedVipAddresses=HELLO-NETFLIX-OSS" -d --name zuul --link eureka:eureka netflixoss/zuul:1.0.28
 ```
 
 This will start a Zuul server that will front end the sample application.  The container will be linked to the Eureka container instance, so a minute or so after startup, you should see it show up in the Eureka console.  Also, given we overrode the origin by providing a Eureka based vip address, all requests to the Zuul server will be proxied to any instances registered in Eureka for the Hello Netflix OSS sample application.
