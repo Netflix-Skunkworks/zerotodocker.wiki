@@ -1,5 +1,8 @@
 Once you have the images, get ready to run them.  As documented in the launchcommands.txt, here are the steps and explanations:
 
+### Accessing the container network
+The below assumes you have direct access to the container network.  Depending on your environment, you may want to use [docker port mapping](https://docs.docker.com/reference/run/#expose-incoming-ports) in order to indirectly access that network.  Additionally if you are running each container on a unique machine, you may want to use the [host network directly](https://docs.docker.com/reference/run/#network-settings).
+
 ### Java and Tomcat
 Instead of using existing images for Java and Tomcat by other Docker community members, we have chosen to replicate these within our own Netflix trusted builds, so we have complete control over the versions of Java and Tomcat.  Also, by creating our own we are certain about their contents making the builds even more trustable.  You should not need to run these images by themselves as they are just base images for the following NetflixOSS images.
 
