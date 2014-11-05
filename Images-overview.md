@@ -19,3 +19,5 @@ Runtime Platform Images:
 | eureka | tomcat | Eureka 1.1.142 |
 | hello-netflix-oss | tomcat | Karyon Hello Netflix OSS Sample App 1.0.27 |
 | zuul | tomcat | Zuul 1.0.28 |
+
+If you are interested in the differences between these images and production configuration of NetflixOSS code, please read the ["Why Not Production"](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Not-Production) page.
