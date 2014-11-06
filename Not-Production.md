@@ -8,7 +8,7 @@ The NetflixOSS services shown here are configured as single instances and do not
 
 2. Security
 
-There has been no attempt to harden these containers.  Specifically, be careful of the Asgard image as it requires you to provide your EC2 credentials.  At Netflix, we use on instance keys that expire and IAM roles to ensure keys are not super user and valid in a way that can be exploited by someone forever.  We may, in the future, make these images work with these EC2 security concepts, but the intent was to be able to run the images anywhere Docker runs, so we didn't want to set a hard dependency.
+There has been no attempt to harden these containers.  Specifically, be careful of the Asgard image as it requires you to provide your EC2 credentials.  At Netflix, we use on [instance keys that expire and IAM roles](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html) to ensure keys are not super user and valid in a way that can be exploited by someone forever and would encourage you to run this way as well.  We may, in the future, make these images work with these EC2 security concepts, but the intent was to be able to run the images anywhere Docker runs, so we didn't want to set a hard dependency.
 
 3. Operational Visibility
 
