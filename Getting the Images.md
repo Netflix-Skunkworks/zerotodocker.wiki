@@ -2,7 +2,7 @@ You can use these Docker build files in two ways.
 
 Recommended:
 
-* Perform a docker run which will perform a docker pull from our [trusted builds on Dockerhub](https://registry.hub.docker.com/repos/netflixoss/).
+* Perform a docker run which will perform a docker pull from our [trusted builds on Dockerhub](https://registry.hub.docker.com/repos/netflixoss/).  The docker run commands are [shown here].(https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Running-the-Images)
 
 If you want to know how it works:
 
