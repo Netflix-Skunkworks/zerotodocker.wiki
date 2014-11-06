@@ -10,7 +10,7 @@ Instead of using existing images for Java and Tomcat by other Docker community m
 ```
 docker run -d --name asgard -v `pwd`/asgard/Config.groovy.mine:/root/.asgard/Config.groovy netflixoss/asgard:1.5
 ```
-Before running this command, you must create a Config.groovy.mine by customizing the provided Config.groovy.  You will see that you need to provide your Amazon EC2 AccountIDNumber, AccountAccessKeyId, AccountAccessKeySecretKey updating four fields.  By running this command you will be adding your Config.groovy into where Asgard looks for configuration.
+Before running this command, you must create a Config.groovy.mine by customizing the provided Config.groovy.  You will see that you need to provide your Amazon EC2 AccountIDNumber, AccountAccessKeyId, AccountAccessKeySecretKey updating four fields.  You can add these to Config.groovy using static keys, but we highly suggest using [expiring and IAM role controller keys](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html).  By running this command you will be adding your Config.groovy into where Asgard looks for configuration.
 
 Once started, you can get the IP address by running ./dinspect.sh and loading the following url:
 
