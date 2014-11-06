@@ -12,7 +12,9 @@ docker run -d --name asgard -v `pwd`/Config.groovy.mine:/root/.asgard/Config.gro
 ```
 Before running this command, you must create a Config.groovy.mine by customizing the provided Config.groovy.  You will see that you need to provide your Amazon EC2 AccountIDNumber, AccountAccessKeyId, AccountAccessKeySecretKey updating four fields.  You can add these to Config.groovy using static keys, but we highly suggest using [expiring and IAM role controller keys](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html).  By running this command you will be adding your Config.groovy into where Asgard looks for configuration.
 
-Once started, you can get the IP address by running ./dinspect.sh and loading the following url:
+Once started, you can get the IP address by running ./dinspect.sh that is in this project.  Otherwise you can run docker inspect CONTAINERNAME to find individual ip addresses
+
+Once you have the correct URL, load the following url:
 
 ```
 http://ASGARDIPADDRESS:8080/
