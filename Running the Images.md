@@ -1,5 +1,8 @@
 Once you have the images, get ready to run them.  As documented in the launchcommands.txt, here are the steps and explanations:
 
+### Named containers
+The below instructions name the running containers so clients can access them via Docker linking.  This means that when they exit you won't be able to re-run the container with the same name.  If you stop a container, please docker rm the container.
+
 ### Accessing the container network
 The below assumes you have direct access to the container network.  Depending on your environment, you may want to use [docker port mapping](https://docs.docker.com/reference/run/#expose-incoming-ports) in order to indirectly access that network.  Additionally if you are running each container on a unique machine, you may want to use the [host network directly](https://docs.docker.com/reference/run/#network-settings).
 
