@@ -1,6 +1,13 @@
 security_monkey
 -------------------------
 
+The current security_monkey docker images are **not production ready**.  This guide will help you get up and running quickly, but take note of the following:
+
+* The docker images ship with a self-signed certificate and private key.  You will want to replace these with a trusted certificate.
+* SES / SMTP are not enabled currently in these docker images.  You may not receive e-mails.
+* Ensure the docker host has the correct time.  Communication with the AWS API's require the container to be within 15 minutes of actual.
+* The docker images currently do not export logs off the container.
+
 ## Create IAM Role (name it SecurityMonkey)
 
 In the AWS Console, setup an IAM Role named __SecurityMonkey__.  This role should have read-only permissions to the items security_monkey will monitor:
@@ -137,6 +144,8 @@ Init the DB:
 
     docker run -i -t --name security_monkey-apiinit --link security_monkey-postgres:postgres netflixoss/security_monkey-apiinit:latest
 
+Make sure the boto.cfg file (created earlier) is in the current folder before proceeding.
+
 Run the API:
 
     docker run -i -d --name security_monkey-api --link security_monkey-postgres:postgres -v `pwd`/boto.cfg:/etc/boto.cfg:ro netflixoss/security_monkey-api:latest
@@ -145,13 +154,21 @@ Run Nginx:
 
     docker run -i -d --name security_monkey-nginx --link security_monkey-api:smapi netflixoss/security_monkey-nginx:latest
 
+Determine the IP address of the security_monkey-nginx container.  You will need this for the browser in the next step.
+
+    docker ps -q | xargs docker inspect --format '{{ .NetworkSettings.IPAddress }}  {{ .Name }} {{ .Config.Image }} {{ .State.Running }} {{ .Id }}'
+
 Bring up the website and create a user account.
 
     https://SECURITY_MONKEY_NGINX/register
 
+![Register a new user account.](http://i.imgur.com/PAIYRcP.png)
+
 Once you have created an account, navigate to the settings page to create a new AWS account:
 
     https://SECURITY_MONKEY_NGINX/#/createaccount
+
+![Create a new AWS account in Security Monkey](http://i.imgur.com/IXjVuJo.png)
 
 After an AWS account has been created, run the scheduler
 
@@ -160,3 +177,7 @@ After an AWS account has been created, run the scheduler
 In a few minutes, you should start seeing results in the web UI:
 
     https://SECURITY_MONKEY_NGINX/#/
+
+You can set the AutoRefresh so the website checks for updates every 30 seconds.
+
+![Set AutoRefresh to True when waiting for a change to appear in security_monkey.](http://i.imgur.com/5LncUWH.png)
