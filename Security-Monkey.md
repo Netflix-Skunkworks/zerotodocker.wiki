@@ -142,17 +142,17 @@ Run Postgres:
 
 Init the DB:
 
-    docker run -i -t --name security_monkey-apiinit --link security_monkey-postgres:postgres netflixoss/security_monkey-apiinit:latest
+    docker run -i -t --name security_monkey-apiinit --link security_monkey-postgres:postgres netflixoss/security_monkey-apiinit:0.2.0
 
 Make sure the boto.cfg file (created earlier) is in the current folder before proceeding.
 
 Run the API:
 
-    docker run -i -d --name security_monkey-api --link security_monkey-postgres:postgres -v `pwd`/boto.cfg:/etc/boto.cfg:ro netflixoss/security_monkey-api:latest
+    docker run -i -d --name security_monkey-api --link security_monkey-postgres:postgres -v `pwd`/boto.cfg:/etc/boto.cfg:ro netflixoss/security_monkey-api:0.2.0
 
 Run Nginx:
 
-    docker run -i -d --name security_monkey-nginx --link security_monkey-api:smapi netflixoss/security_monkey-nginx:latest
+    docker run -i -d --name security_monkey-nginx --link security_monkey-api:smapi netflixoss/security_monkey-nginx:0.2.0
 
 Determine the IP address of the security_monkey-nginx container.  You will need this for the browser in the next step.
 
@@ -172,7 +172,7 @@ Once you have created an account, navigate to the settings page to create a new 
 
 After an AWS account has been created, run the scheduler
 
-    docker run -i -d --name security_monkey-scheduler --link security_monkey-postgres:postgres -v `pwd`/boto.cfg:/etc/boto.cfg:ro netflixoss/security_monkey-scheduler:latest
+    docker run -i -d --name security_monkey-scheduler --link security_monkey-postgres:postgres -v `pwd`/boto.cfg:/etc/boto.cfg:ro netflixoss/security_monkey-scheduler:0.2.0
 
 In a few minutes, you should start seeing results in the web UI:
 
