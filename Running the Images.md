@@ -73,3 +73,7 @@ Once started, obtain the IP address using dinspect.sh and then load the followin
 ```
 http://ZUULIPADDRESS:8080/
 ```
+
+### Security Monkey
+
+The configuration of security monkey requires additional Amazon configuration.  Also, it is composed of multiple images.  Follow the [guide to running Security Monkey on the wiki](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Security-Monkey).
