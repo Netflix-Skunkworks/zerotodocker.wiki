@@ -1,18 +1,19 @@
-Base Images:
+## Base Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
 | java   | ubuntu | Oracle Java 1.7.0_72-b14 |
 | tomcat | java | Tomcat 7.0.56 |
 
-Standalone Images:
+## Standalone Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
 | exhibitor-zookeeper | java | Exhibitor 1.5.2 and Zookeeper 3.4.6 |
 | asgard | tomcat | Asgard 1.5 |
+| edda | tomcat | Edda 2.1 |
 
-Runtime Platform Images:
+## Runtime Platform Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
@@ -20,7 +21,7 @@ Runtime Platform Images:
 | hello-netflix-oss | tomcat | Karyon Hello Netflix OSS Sample App 1.0.27 |
 | zuul | tomcat | Zuul 1.0.28 |
 
-Security Monkey Images:
+## Security Monkey Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
@@ -30,4 +31,4 @@ Security Monkey Images:
 | security_monkey-nginx | nginx:1.7.7 | security_monkey-nginx 0.2.0 |
 | security_monkey-scheduler | ubuntu:14.04 | security_monkey-scheduler 0.2.0 |
 
-If you are interested in the differences between these images and production configuration of NetflixOSS code, please read the ["Why Not Production"](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Not-Production) page.
+If you are interested in the differences between these images and production configuration of NetflixOSS code, please read the [Why Not Production](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Not-Production) page.
