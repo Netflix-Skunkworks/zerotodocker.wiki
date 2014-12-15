@@ -1,7 +1,7 @@
 * [[Not Production]]
 * [[Images Overview]]
 * [[Getting the Images]]
-* [[FAQ]]
 * [[Running the Images]]
   * [[Edda]]
   * [[Security Monkey]]
+* [[FAQ]]
