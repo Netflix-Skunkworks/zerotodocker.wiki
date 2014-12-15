@@ -1,6 +1,6 @@
 ## Introduction
 
-[Netflix/Edda](https://github.com/Netflix/edda/wiki) is a caching service for AWS API calls that can help mitigate the effects of throttling.  Instead of querying AWS APIs for information about your systems, use Edda.
+[Netflix/Edda](https://github.com/Netflix/edda/wiki) is a caching service for AWS API calls that can help mitigate the effects of throttling.  Instead of querying AWS APIs for information about your systems, use Edda and save your AWS API calls for creating and modifying resources.
 
 ## Caveats
 
