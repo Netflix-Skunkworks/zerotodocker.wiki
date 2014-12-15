@@ -1,11 +1,11 @@
-## Base Images
+### Base Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
 | java   | ubuntu | Oracle Java 1.7.0_72-b14 |
 | tomcat | java | Tomcat 7.0.56 |
 
-## Standalone Images
+### Standalone Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
@@ -13,7 +13,7 @@
 | asgard | tomcat | Asgard 1.5 |
 | edda | tomcat | Edda 2.1 |
 
-## Runtime Platform Images
+### Runtime Platform Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
@@ -21,7 +21,7 @@
 | hello-netflix-oss | tomcat | Karyon Hello Netflix OSS Sample App 1.0.27 |
 | zuul | tomcat | Zuul 1.0.28 |
 
-## Security Monkey Images
+### Security Monkey Images
 
 | Name | Base Image | Contained |
 | ---- | ---------- | --------- |
