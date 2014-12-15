@@ -1,5 +1,5 @@
 * [[Not Production]]
-* [[Images overview]]
+* [[Images Overview]]
 * [[Getting the Images]]
 * [[FAQ]]
 * [[Running the Images]]
