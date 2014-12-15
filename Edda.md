@@ -16,16 +16,16 @@ The current Edda docker image is **not production ready**. This guide will help 
 
 # Configure 
 
-* Copy the `edda.properties` template file to `edda.properties.mine`.
-* Set `edda.s3current.bucket=` to your new S3 bucket name.
+* Copy the `edda.properties` template file to `edda.properties.mine` and make modifications there.
+* Set `edda.s3current.bucket=` to your new S3 bucket name
 * For local workstation execution:
-** Set `edda.aws.accessKey=`
-** Set `edda.aws.secretKey=`
+  * Set `edda.aws.accessKey=`
+  * Set `edda.aws.secretKey=`
 * For AWS execution:
-** Launch an instance with an IAM role that grants the equivalent of the PowerUser role.
-* If you want to minimize the rights associated with the role used for Edda, follow these guidelines:
-** Read/write access is required for DynamoDB and S3.
-** Read access is required for the rest of the resources you want to crawl (i.e. describe... calls).
+  * Launch an instance with an IAM Role that grants the equivalent of the PowerUser role.
+* If you want to minimize the rights associated with the role used for Edda, then follow these guidelines:
+  * Read/write access is required for DynamoDB and S3.
+  * Read access is required for the rest of the resources you want to crawl (i.e. describe... calls).
 
 # Run the Container
 
