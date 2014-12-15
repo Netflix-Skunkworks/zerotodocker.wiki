@@ -9,6 +9,7 @@ The current Edda docker image is **not production ready**. This guide will help 
 * Ensure the docker host has the correct time. Communication with the AWS API's require the container to be within 15 minutes of actual.
 * The docker images currently do not export logs off the container. Logging is set to INFO level, which is fairly verbose.
 * The Tomcat configuration has not been tuned for large collections.
+* The IAM role guidance has not been tweaked to the absolute minimum set of permissions.
 
 # Pre-Requisites
 
@@ -17,8 +18,9 @@ The current Edda docker image is **not production ready**. This guide will help 
 # Configure 
 
 * Copy the `edda.properties` template file to `edda.properties.mine` and make modifications there.
-* Set `edda.s3current.bucket=` to your new S3 bucket name
-* For local workstation execution:
+* Set `edda.s3current.bucket=` to your new S3 bucket name.
+* Set `edda.region=` to the region that you are using.
+* For local workstation execution, configure keys that have the PowerUser role:
   * Set `edda.aws.accessKey=`
   * Set `edda.aws.secretKey=`
 * For AWS execution:
