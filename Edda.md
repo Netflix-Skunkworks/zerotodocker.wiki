@@ -20,6 +20,7 @@ The current Edda docker image is **not production ready**. This guide will help 
 * Copy the `edda.properties` template file to `edda.properties.mine` and make modifications there.
 * Set `edda.s3current.bucket=` to your new S3 bucket name.
 * Set `edda.region=` to the region that you are using.
+* No configuration is necessary for DynamoDB; the service will create the tables needed at startup.
 * For local workstation execution, configure keys that have the PowerUser role:
   * Set `edda.aws.accessKey=`
   * Set `edda.aws.secretKey=`
