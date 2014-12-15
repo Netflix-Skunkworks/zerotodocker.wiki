@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 [Netflix/Edda](https://github.com/Netflix/edda/wiki) is a caching service for AWS API calls that can help mitigate the effects of throttling.  Instead of querying AWS APIs for information about your systems, use Edda.
 
-# Caveats
+## Caveats
 
 The current Edda docker image is **not production ready**. This guide will help you get up and running quickly, but take note of the following:
 
@@ -11,11 +11,11 @@ The current Edda docker image is **not production ready**. This guide will help 
 * The Tomcat configuration has not been tuned for large collections.
 * The IAM role guidance has not been tweaked to the absolute minimum set of permissions.
 
-# Pre-Requisites
+## Pre-Requisites
 
 * Create an S3 bucket to store the current resource crawl state.
 
-# Configure 
+## Configure 
 
 * Copy the `edda.properties` template file to `edda.properties.mine` and make modifications there.
 * Set `edda.s3current.bucket=` to your new S3 bucket name.
@@ -31,7 +31,7 @@ The current Edda docker image is **not production ready**. This guide will help 
   * Read/write access is required for DynamoDB and S3.
   * Read access is required for the rest of the resources you want to crawl (i.e. describe... calls).
 
-# Run the Container
+## Run the Container
 
 ```
 docker run -d \
@@ -41,7 +41,7 @@ docker run -d \
   netflixoss/edda:2.1
 ```
 
-# Test the Container
+## Test the Container
 
 Test the Edda service by querying for instances and security groups.
 
@@ -52,7 +52,7 @@ curl -g 'localhost:8080/api/v2/aws/securityGroups;_pp'
 
 See the [Edda REST API documentation](https://github.com/Netflix/edda/wiki/REST) for additional use cases.
 
-# Inspect the Container
+## Inspect the Container
 
 ```
 docker exec -i -t edda bash
