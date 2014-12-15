@@ -2,6 +2,8 @@
 
 [Netflix/Edda](https://github.com/Netflix/edda/wiki) is a caching service for AWS API calls that can help mitigate the effects of throttling.  Instead of querying AWS APIs for information about your systems, use Edda and save your AWS API calls for creating and modifying resources.
 
+The configuration of this container drops the use of MongoDB in favor of using DynamoDB and S3.
+
 ## Caveats
 
 The current Edda Docker image is **not production ready**. This guide will help you get up and running quickly, but take note of the following:
