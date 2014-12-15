@@ -26,7 +26,7 @@ The current Edda Docker image is **not production ready**. This guide will help 
 1. For AWS execution:
   1. Launch an instance with an IAM Role that grants the equivalent of the PowerUser role.
 
-No configuration is necessary for DynamoDB; the service will create the tables needed at startup.
+No configuration is necessary for DynamoDB; the service will create the tables needed at startup.  If you decide to change your S3 bucket name after you have started the service for the first time, then you will need to delete the `edda-s3current-collection-index-dev` table in DynamoDB before starting the service with the new configuration.
 
 If you want to minimize the rights associated with the role used for Edda, then follow these guidelines:
 * Read/write access is required for DynamoDB and S3.
