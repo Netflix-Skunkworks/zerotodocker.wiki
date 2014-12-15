@@ -4,7 +4,7 @@
 
 ## Caveats
 
-The current Edda docker image is **not production ready**. This guide will help you get up and running quickly, but take note of the following:
+The current Edda Docker image is **not production ready**. This guide will help you get up and running quickly, but take note of the following:
 
 * Ensure the docker host has the correct time. Communication with the AWS API's require the container to be within 15 minutes of actual.
 * The docker images currently do not export logs off the container. Logging is set to INFO level, which can be verbose.  Override the `log4j.category.com.netflix.edda` property to set a less verbose logging level, if you need to save disk space.
