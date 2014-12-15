@@ -8,7 +8,7 @@ The current Edda docker image is **not production ready**. This guide will help 
 
 * Ensure the docker host has the correct time. Communication with the AWS API's require the container to be within 15 minutes of actual.
 * The docker images currently do not export logs off the container. Logging is set to INFO level, which can be verbose.  Override the `log4j.category.com.netflix.edda` property to set a less verbose logging level, if you need to save disk space.
-* The Tomcat configuration has not been tuned for large collections.
+* The Tomcat JVM configuration has not been tuned for large collections.
 * The IAM role guidance has not been tweaked to the absolute minimum set of permissions.
 
 ## Pre-Requisites
