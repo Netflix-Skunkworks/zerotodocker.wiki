@@ -4,4 +4,5 @@
 * [[Running the Images]]
   * [[Edda]]
   * [[Security Monkey]]
+  * [[Sketchy]]
 * [[FAQ]]
