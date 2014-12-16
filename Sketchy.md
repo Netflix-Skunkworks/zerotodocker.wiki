@@ -9,7 +9,7 @@ The current sketchy docker images are **not production ready**.  This guide will
 ## Run all the dockers:
 
 Run Redis:
-    docker run -d --name sketchy_redis redis:2.8.9
+   docker run -d --name sketchy_redis redis:2.8.9
 
 Run Postgres:
 
