@@ -41,7 +41,7 @@ If you want to minimize the rights associated with the role used for Edda, then 
 ```
 docker run -d \
   --name edda \
-  -p :8080:8080 \
+  -p 8080:8080 \
   -v `pwd`/edda.properties.mine:/tomcat/webapps/ROOT/WEB-INF/classes/edda.properties \
   netflixoss/edda:2.1
 ```
