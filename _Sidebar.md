@@ -2,6 +2,7 @@
 * [[Images Overview]]
 * [[Getting the Images]]
 * [[Running the Images]]
+  * [[Atlas]]
   * [[Edda]]
   * [[Security Monkey]]
   * [[Sketchy]]
