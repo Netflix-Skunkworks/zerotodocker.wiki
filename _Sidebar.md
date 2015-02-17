@@ -4,6 +4,7 @@
 * [[Running the Images]]
   * [[Atlas]]
   * [[Edda]]
+  * [[Genie]]
   * [[Security Monkey]]
   * [[Sketchy]]
 * [[FAQ]]
