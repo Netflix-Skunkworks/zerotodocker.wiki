@@ -12,7 +12,8 @@ The current Genie Docker image is **not production ready**. This guide will help
 
 ## Pre-Requisites
 
-* Docker 1.5+. The Genie image was developed and tested using Docker 1.5.0 so some of these steps or functionality may not be available in older versions. In particular the ability to edit ```/etc/hosts``` is not available in older versions of Docker.
+* Docker 1.5+
+    * The Genie image was developed and tested using Docker 1.5.0 so some of these steps or functionality may not be available in older versions. In particular the ability to edit ```/etc/hosts``` is not available in older versions of Docker.
 
 ## Configure
 
