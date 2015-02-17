@@ -7,3 +7,5 @@ The configuration of this container has no dependencies on AWS and includes an e
 ## Releases
 
 For instructions on how to set up a specific Genie release please see one of the below pages.
+
+* [2.0.0](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Genie-2.0.0)
