@@ -9,6 +9,7 @@ The current Genie Docker image is **not production ready**. This guide will help
 * There has been no tuning of memory settings for Tomcat or the launched processes on the Genie container
 * By default the MySQL connection for Genie launches a connection pool with 20 connections. There hasn't been any extensive testing of the MySQL container to see if this causes problems.
 * There is no real way to flexibly configure the Genie node beyond instructions included here. This will hopefully be improved upon in future releases.
+* Since Genie usually runs on a fully fleshed out system it uses getHostName functionality from Java Libraries to dynamically create some links in the UI. Within Docker this returns container ID which if you're accessing the UI from a Host (e.g. Mac) browser will present broken links. Just replace the host with the IP address of the Genie Docker image and it will work. We're hoping to fix this in future releases.
 
 ## Pre-Requisites
 
