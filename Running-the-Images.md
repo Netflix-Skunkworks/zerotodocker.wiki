@@ -36,7 +36,7 @@ http://EXHIBITORIPADDRESS:8080/exhibitor/v1/ui/index.html
 
 ### Eureka
 ```
-docker run -d --name eureka -d netflixoss/eureka:1.1.142
+docker run -d --name eureka -d netflixoss/eureka:1.1.147
 ```
 
 This will start the Eureka server with a name of "eureka", which means anyone who links to the container will be able to address the server via the hostname **eureka**.
