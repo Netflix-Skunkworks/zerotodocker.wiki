@@ -11,5 +11,6 @@ cluster and command within Genie and then executing jobs on that cluster through
 
 For instructions on how to set up a specific Genie release please see one of the below pages.
 
+* [2.2.0](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Genie-2.2.0)
 * [2.1.0](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Genie-2.1.0)
 * [2.0.0](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Genie-2.0.0)
