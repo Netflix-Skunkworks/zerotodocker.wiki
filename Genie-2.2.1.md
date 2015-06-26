@@ -1,6 +1,6 @@
 ## Introduction
 
-This page contains instructions on how to setup Genie 2.2.0. If you're looking for a different version please see the
+This page contains instructions on how to setup Genie 2.2.1. If you're looking for a different version please see the
 list of releases [here](https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Genie#releases).
 
 ## Caveats
@@ -187,13 +187,13 @@ name
 ### With Hadoop For Example
 
 ```
-docker run --name genie --link mysql-genie:mysql-genie --link hadoop-genie:hadoop-genie -d netflixoss/genie:2.2.0
+docker run --name genie --link mysql-genie:mysql-genie --link hadoop-genie:hadoop-genie -d netflixoss/genie:2.2.1
 ```
 
 ### Standalone
 
 ```
-docker run --name genie --link mysql-genie:mysql-genie -d netflixoss/genie:2.2.0
+docker run --name genie --link mysql-genie:mysql-genie -d netflixoss/genie:2.2.1
 ```
 
 ## Monitor
@@ -398,7 +398,7 @@ To reset the whole system stop and remove all the docker containers and rerun th
     * [All Posts](http://techblog.netflix.com/search/label/big%20data) from the Big Data Team at Netflix
 * Genie Github
     * [Wiki](https://github.com/Netflix/genie/wiki)
-    * [2.2.0 Source](https://github.com/Netflix/genie/tree/2.2.0)
+    * [2.2.1 Source](https://github.com/Netflix/genie/tree/2.2.1)
 * Client API Documentation
     * [REST](http://netflix.github.io/genie/docs/api/)
     * [Python](https://pypi.python.org/pypi/nflx-genie-client/2.2.0)
