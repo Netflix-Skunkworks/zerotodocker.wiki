@@ -36,7 +36,7 @@ http://EXHIBITORIPADDRESS:8080/exhibitor/v1/ui/index.html
 
 ### Eureka
 ```
-docker run -d --name eureka -d netflixoss/eureka:1.1.147
+docker run -d --name eureka -d netflixoss/eureka:1.3.1
 ```
 
 This will start the Eureka server with a name of "eureka", which means anyone who links to the container will be able to address the server via the hostname **eureka**.
@@ -49,7 +49,7 @@ http://EUREKAIPADDRESS:8080/eureka/
 
 ### Hello Netflix OSS Sample application
 ```
-docker run -d --name hello-netflix-oss --link eureka:eureka netflixoss/hello-netflix-oss:1.0.27
+docker run -d --name hello-netflix-oss --link eureka:eureka netflixoss/hello-netflix-oss:1.0.28
 ```
 
 This will start a sample Karyon server.  The container will be linked to the Eureka container instance, so a minute or so after startup, you should see it show up in the Eureka console.
