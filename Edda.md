@@ -62,3 +62,7 @@ See the [Edda REST API documentation](https://github.com/Netflix/edda/wiki/REST)
 ```
 docker exec -i -t edda bash
 ```
+
+```
+tail -f jetty.log
+```
