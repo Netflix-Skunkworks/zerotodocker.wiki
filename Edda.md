@@ -23,12 +23,12 @@ The current Edda Docker image is **not production ready**. This guide will help 
 1. Set `edda.region=` to the region that you are using.
 1. Set `edda.s3current.bucket=` to your new S3 bucket name.
 1. For local workstation execution, configure keys that have the PowerUser role:
-  1. Set `edda.aws.accessKey=`
-  1. Set `edda.aws.secretKey=`
+    1. Set `edda.aws.accessKey=`
+    1. Set `edda.aws.secretKey=`
 1. For AWS execution:
-  1. Comment out `edda.aws.accessKey=`
-  1. Comment out `edda.aws.secretKey=`
-  1. Launch an instance with an IAM Role that grants the equivalent of the PowerUser role.
+    1. Comment out `edda.aws.accessKey=`
+    1. Comment out `edda.aws.secretKey=`
+    1. Launch an instance with an IAM Role that grants the equivalent of the PowerUser role.
 
 No configuration is necessary for DynamoDB; the service will create the tables needed at startup.  If you decide to change your S3 bucket name after you have started the service for the first time, then you will need to delete the `edda-s3current-collection-index-dev` table in DynamoDB before starting the service with the new configuration.
 
