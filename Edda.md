@@ -20,8 +20,8 @@ The current Edda Docker image is **not production ready**. This guide will help 
 ## Configure 
 
 1. Copy the `edda.properties` [template file](https://github.com/Netflix-Skunkworks/zerotodocker/blob/master/edda/2.1/edda.properties) to `edda.properties.mine` and make modifications there.
-1. Set `edda.region=` to the region that you are using.
-1. Set `edda.s3current.bucket=` to your new S3 bucket name.
+    1. Set `edda.region=` to the region that you are using.
+    1. Set `edda.s3current.bucket=` to your new S3 bucket name.
 1. For local workstation execution, configure keys that have the PowerUser role:
     1. Set `edda.aws.accessKey=`
     1. Set `edda.aws.secretKey=`
